@@ -4,8 +4,6 @@
 
 Today, I continued my Machine Learning journey by learning about **Model Evaluation**. After understanding how to train a machine learning model, I wanted to learn how to measure its performance and understand whether its predictions are reliable.
 
-In this session, I worked with the Iris dataset and implemented a Decision Tree Classifier to understand how machine learning models are evaluated.
-
 ## Topics I Covered Today
 
 ### 1. Train-Test Split
@@ -88,14 +86,3 @@ My key takeaways:
 - Seaborn
 - GitHub
 
-## What's Next?
-
-**Day 09 – Overfitting, Underfitting and Regularization**
-
-I will continue learning how to improve machine learning models, understand overfitting and underfitting in more detail, and explore techniques that help models generalize better.
-
----
-
-**Learning in public, one day at a time! 🚀**
-
-#MachineLearning #Python #DataScience #ModelEvaluation #100DaysOfMachineLearning
