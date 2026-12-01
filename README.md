@@ -1,5 +1,4 @@
 # Day 08 – Machine Learning: Model Evaluation
-
 ## About This Day
 
 Today, I continued my Machine Learning journey by learning about **Model Evaluation**. After understanding how to train a machine learning model, I wanted to learn how to measure its performance and understand whether its predictions are reliable.
